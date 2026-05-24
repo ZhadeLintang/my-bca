@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.28);
+}
+
+.bg-hero-glow {
+  background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 18%), radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.18), transparent 22%);
+}
+
+.glass-card {
+  @apply backdrop-blur-xl bg-white/10 border border-white/10 shadow-glow;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
